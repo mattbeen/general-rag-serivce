@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What is Artificial Intelligence?",
+    "answer": "Artificial Intelligence (AI) is the branch of computer science focused on creating machines that can perform tasks requiring human intelligence."
+  },
+  {
+    "question": "What are the main types of AI?",
+    "answer": "The main types are Artificial Narrow Intelligence (ANI), Artificial General Intelligence (AGI), and Artificial Superintelligence (ASI)."
+  },
+  {
+    "question": "What is Machine Learning?",
+    "answer": "Machine Learning is a subset of AI where systems learn patterns from data to make predictions without explicit programming."
+  },
+  {
+    "question": "How does Deep Learning differ from traditional Machine Learning?",
+    "answer": "Deep Learning uses neural networks with multiple layers to model complex data, while traditional ML often relies on simpler models."
+  },
+  {
+    "question": "What are neural networks?",
+    "answer": "Neural networks are computing systems inspired by the human brain to recognize patterns and process data."
+  },
+  {
+    "question": "What is Natural Language Processing (NLP)?",
+    "answer": "NLP is the AI branch that enables machines to understand, interpret, and generate human language."
+  },
+  {
+    "question": "What is reinforcement learning?",
+    "answer": "Reinforcement learning is a type of ML where an agent learns to make decisions by receiving rewards or penalties."
+  },
+  {
+    "question": "What is overfitting in machine learning?",
+    "answer": "Overfitting occurs when a model learns noise in the training data, performing well on it but poorly on unseen data."
+  },
+  {
+    "question": "What are hyperparameters in AI models?",
+    "answer": "Hyperparameters are external configuration settings, like learning rate or number of layers, that govern the training process."
+  },
+  {
+    "question": "What is the difference between supervised and unsupervised learning?",
+    "answer": "Supervised learning uses labeled data to train models, while unsupervised learning finds patterns in unlabeled data."
+  },
+  {
+    "question": "What is an autoencoder?",
+    "answer": "An autoencoder is a neural network used to learn compressed representations of data, useful for tasks like denoising and dimensionality reduction."
+  },
+  {
+    "question": "What is a generative adversarial network (GAN)?",
+    "answer": "A GAN consists of two neural networks—the generator and discriminator—that compete to create realistic synthetic data."
+  },
+  {
+    "question": "What is transfer learning?",
+    "answer": "Transfer learning uses a pretrained model on a similar task and fine-tunes it for a new task to save training time and improve performance."
+  },
+  {
+    "question": "What are the applications of AI in healthcare?",
+    "answer": "AI is used in medical imaging analysis, drug discovery, personalized treatment, and predictive diagnostics."
+  },
+  {
+    "question": "What is the Turing Test?",
+    "answer": "The Turing Test measures a machine's ability to exhibit intelligent behavior indistinguishable from a human."
+  },
+  {
+    "question": "What is bias in AI models?",
+    "answer": "Bias occurs when AI systems produce unfair outcomes due to skewed or unrepresentative training data."
+  },
+  {
+    "question": "What is Explainable AI?",
+    "answer": "Explainable AI seeks to make AI decision processes transparent and understandable to humans."
+  },
+  {
+    "question": "What is computer vision?",
+    "answer": "Computer vision is the field of AI focused on enabling machines to interpret and understand images and videos."
+  },
+  {
+    "question": "What is the difference between Artificial Intelligence and Data Science?",
+    "answer": "AI focuses on creating intelligent agents, while Data Science involves extracting knowledge and insights from data."
+  },
+  {
+    "question": "What is the role of big data in AI?",
+    "answer": "Big data provides the large volumes of training data necessary for effective AI model training."
+  },
+  {
+    "question": "What are chatbots?",
+    "answer": "Chatbots are AI systems designed to interact with humans via natural language in conversational interfaces."
+  },
+  {
+    "question": "What is the ethical concern regarding AI and jobs?",
+    "answer": "AI automation may lead to displacement of jobs, raising concerns about future employment and economic impacts."
+  },
+  {
+    "question": "What is clustering in machine learning?",
+    "answer": "Clustering groups a set of objects so that those in the same group are more similar to each other than to those in other groups."
+  },
+  {
+    "question": "What is feature engineering?",
+    "answer": "Feature engineering involves creating input features from raw data to improve the performance of machine learning models."
+  },
+  {
+    "question": "What is the difference between AI, Machine Learning, and Deep Learning?",
+    "answer": "AI is the broad field of creating intelligent machines; ML is a subset using data-driven learning; Deep Learning is a subset of ML using deep neural networks."
+  }
+]

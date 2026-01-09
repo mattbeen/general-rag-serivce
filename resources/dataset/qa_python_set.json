@@ -1,0 +1,102 @@
+[
+  {
+    "question": "Explain the difference between a list and a tuple in Python.",
+    "answer": "Lists are mutable (can be changed), tuples are immutable (cannot be changed). Lists have more built-in methods; tuples are faster and can be used as dictionary keys."
+  },
+  {
+    "question": "How do you handle exceptions in Python? Provide examples.",
+    "answer": "Using try-except blocks. Example: try: x = 1/0 except ZeroDivisionError: print('Cannot divide by zero')"
+  },
+  {
+    "question": "Write a Python function to check if a string is a palindrome.",
+    "answer": "def is_palindrome(s): return s == s[::-1]"
+  },
+  {
+    "question": "Implement a function to find the factorial of a number using recursion.",
+    "answer": "def factorial(n): return 1 if n==0 else n*factorial(n-1)"
+  },
+  {
+    "question": "How does Python manage memory for objects?",
+    "answer": "Python uses reference counting and a garbage collector for cyclic references to manage memory automatically."
+  },
+  {
+    "question": "Write Python code to merge two sorted lists into a single sorted list.",
+    "answer": "def merge_lists(a, b): return sorted(a + b)"
+  },
+  {
+    "question": "Explain Python's list comprehensions and provide examples.",
+    "answer": "[x*2 for x in range(5)] creates [0, 2, 4, 6, 8]; a concise way to generate lists."
+  },
+  {
+    "question": "How do you use decorators in Python? Write a simple decorator.",
+    "answer": "A decorator wraps a function to extend behavior. Example: def deco(f): def wrapper(): print('Before'); f(); print('After'); return wrapper"
+  },
+  {
+    "question": "What are generators in Python? Write a generator function for Fibonacci numbers.",
+    "answer": "Generators yield items one at a time, saving memory. Example: def fib(n): a,b=0,1; for _ in range(n): yield a; a,b=b,a+b"
+  },
+  {
+    "question": "Describe the use of *args and **kwargs in function definitions.",
+    "answer": "*args collects extra positional arguments as a tuple; **kwargs collects extra keyword arguments as a dict."
+  },
+  {
+    "question": "Write a function to reverse a linked list in Python.",
+    "answer": "def reverse_list(head): prev=None; cur=head; while cur: nxt=cur.next; cur.next=prev; prev=cur; cur=nxt; return prev"
+  },
+  {
+    "question": "How would you find the most frequent element in a list?",
+    "answer": "Use collections.Counter: most_common = Counter(lst).most_common(1)[0][0]"
+  },
+  {
+    "question": "Implement a basic class with an initializer, class variable, and instance methods.",
+    "answer": "class MyClass:\n  count=0\n  def __init__(self,val):\n    self.val=val\n    MyClass.count+=1\n  def display(self):\n    print(self.val)"
+  },
+  {
+    "question": "Explain the Global Interpreter Lock (GIL) in Python.",
+    "answer": "GIL is a mutex that allows only one thread to execute Python bytecode at a time, limiting multi-threaded CPU-bound parallelism."
+  },
+  {
+    "question": "Write a Python program to check if two strings are anagrams.",
+    "answer": "def is_anagram(s1,s2): return sorted(s1)==sorted(s2)"
+  },
+  {
+    "question": "How do you read and write files in Python?",
+    "answer": "Use open() with modes 'r' for read or 'w' for write. Example: with open('file.txt','r') as f: data=f.read()"
+  },
+  {
+    "question": "Describe how Python handles garbage collection.",
+    "answer": "Python uses reference counting and a cyclic garbage collector to clean up unreachable objects."
+  },
+  {
+    "question": "Implement a queue using two stacks in Python.",
+    "answer": "class Queue:\n def __init__(self): self.s1=[]; self.s2=[]\n def enqueue(self,x): self.s1.append(x)\n def dequeue(self):\n  if not self.s2:\n   while self.s1: self.s2.append(self.s1.pop())\n  return self.s2.pop()"
+  },
+  {
+    "question": "Write a function to flatten a nested list.",
+    "answer": "def flatten(lst):\n  for i in lst:\n   if isinstance(i,list): yield from flatten(i)\n   else: yield i"
+  },
+  {
+    "question": "How do Python's sets differ from lists and tuples?",
+    "answer": "Sets are unordered collections of unique elements; lists and tuples maintain order and may have duplicates."
+  },
+  {
+    "question": "Implement a caching decorator for a function in Python.",
+    "answer": "from functools import lru_cache\n@lru_cache(maxsize=None)\ndef fib(n): return n if n<2 else fib(n-1)+fib(n-2)"
+  },
+  {
+    "question": "Explain context managers and write a simple custom context manager using `with`.",
+    "answer": "Context managers set up and tear down resources. Example: class CM:\n  def __enter__(self): print('Enter')\n  def __exit__(self,*exc): print('Exit')"
+  },
+  {
+    "question": "What is monkey patching in Python? Provide an example.",
+    "answer": "Monkey patching means dynamically modifying classes or modules at runtime. Example: import math; math.sqrt=lambda x: 42"
+  },
+  {
+    "question": "Write code to safely handle multi-threading in Python.",
+    "answer": "Use threading module with Locks. Example: lock=threading.Lock(); lock.acquire(); #critical section; lock.release()"
+  },
+  {
+    "question": "Implement a binary search algorithm in Python.",
+    "answer": "def binary_search(arr,x):\n  low,high=0,len(arr)-1\n  while low<=high:\n   mid=(low+high)//2\n   if arr[mid]==x: return mid\n   elif arr[mid]<x: low=mid+1\n   else: high=mid-1\n  return -1"
+  }
+]
